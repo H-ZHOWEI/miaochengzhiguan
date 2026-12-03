@@ -1,0 +1,20 @@
+{
+  "name": "喵程智管",
+  "description": "Windows 项目进度管理工具：项目/阶段/任务三级结构、阶段流程图、进度自动计算、附件与导出。",
+  "version": "",
+  "platforms": [
+    "pc"
+  ],
+  "category": "效率工具",
+  "icon": "📋",
+  "color": "#3B6EF5",
+  "tags": [
+    "项目管理",
+    "进度",
+    "导出"
+  ],
+  "homepage": "https://github.com/H-ZHOWEI/miaochengzhiguan",
+  "fallback": {
+    "pc": "dist/喵程智管.exe"
+  }
+}
