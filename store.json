@@ -16,5 +16,6 @@
   "homepage": "https://github.com/H-ZHOWEI/miaochengzhiguan",
   "fallback": {
     "pc": "dist/喵程智管.exe"
-  }
+  },
+  "release_date": "2026-11-14"
 }
